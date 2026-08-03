@@ -1,0 +1,591 @@
+[
+  {
+    "id": "misapplied-proportionate-deduction",
+    "name": "Misapplied proportionate deduction",
+    "description": "The room ratio is arithmetically consistent but was extended to independent treatment charges.",
+    "policy": {
+      "roomRentCapPerDay": 6002,
+      "daysAdmitted": 8
+    },
+    "lineItems": [
+      {
+        "id": "S1-ITEM-001",
+        "itemName": "Private Room Charges",
+        "category": "room",
+        "billedAmount": 76903,
+        "insurancePaid": 48016,
+        "deductionReason": "room-rent-cap"
+      },
+      {
+        "id": "S1-ITEM-002",
+        "itemName": "Ward Nursing and Monitoring",
+        "category": "nursing",
+        "billedAmount": 25505,
+        "insurancePaid": 15924.58,
+        "deductionReason": "room-rent-proportionate"
+      },
+      {
+        "id": "S1-ITEM-003",
+        "itemName": "Critical Care Step-Down Monitoring",
+        "category": "nursing",
+        "billedAmount": 19993,
+        "insurancePaid": 6227.270000000019,
+        "deductionReason": "other"
+      },
+      {
+        "id": "S1-ITEM-004",
+        "itemName": "Lead Surgeon Professional Fee",
+        "category": "surgeon_fee",
+        "billedAmount": 75704,
+        "insurancePaid": 47267.38,
+        "deductionReason": "room-rent-proportionate"
+      },
+      {
+        "id": "S1-ITEM-005",
+        "itemName": "Assistant Surgeon Fee",
+        "category": "surgeon_fee",
+        "billedAmount": 16867,
+        "insurancePaid": 16867,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S1-ITEM-006",
+        "itemName": "Modular Operating Theatre Charges",
+        "category": "operating_theatre",
+        "billedAmount": 44191,
+        "insurancePaid": 27591.58,
+        "deductionReason": "room-rent-proportionate"
+      },
+      {
+        "id": "S1-ITEM-007",
+        "itemName": "Specialized OT Equipment Usage",
+        "category": "operating_theatre",
+        "billedAmount": 20733,
+        "insurancePaid": 101,
+        "deductionReason": "other"
+      },
+      {
+        "id": "S1-ITEM-008",
+        "itemName": "Anaesthetist and Monitoring Fee",
+        "category": "anaesthesia",
+        "billedAmount": 22455,
+        "insurancePaid": 101,
+        "deductionReason": "other"
+      },
+      {
+        "id": "S1-ITEM-009",
+        "itemName": "Contrast MRI Study",
+        "category": "investigations",
+        "billedAmount": 15044,
+        "insurancePaid": 9393.04,
+        "deductionReason": "room-rent-proportionate"
+      },
+      {
+        "id": "S1-ITEM-010",
+        "itemName": "CT Angiography",
+        "category": "investigations",
+        "billedAmount": 11358,
+        "insurancePaid": 11358,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S1-ITEM-011",
+        "itemName": "Histopathology and Culture Panel",
+        "category": "investigations",
+        "billedAmount": 9393,
+        "insurancePaid": 9393,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S1-ITEM-012",
+        "itemName": "Serial Blood and Metabolic Panels",
+        "category": "investigations",
+        "billedAmount": 4619,
+        "insurancePaid": 4619,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S1-ITEM-013",
+        "itemName": "IV Antibiotic Course",
+        "category": "pharmacy",
+        "billedAmount": 11458,
+        "insurancePaid": 7154.04,
+        "deductionReason": "room-rent-proportionate"
+      },
+      {
+        "id": "S1-ITEM-014",
+        "itemName": "Post-Operative Analgesics",
+        "category": "pharmacy",
+        "billedAmount": 7681,
+        "insurancePaid": 7681,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S1-ITEM-015",
+        "itemName": "Infusions and Supportive Medicines",
+        "category": "pharmacy",
+        "billedAmount": 5676,
+        "insurancePaid": 5676,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S1-ITEM-016",
+        "itemName": "Sterile Gloves and Procedure Masks",
+        "category": "consumables",
+        "billedAmount": 3161,
+        "insurancePaid": 3161,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S1-ITEM-017",
+        "itemName": "Syringes, Needles and IV Cannulas",
+        "category": "consumables",
+        "billedAmount": 3641,
+        "insurancePaid": 3641,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S1-ITEM-018",
+        "itemName": "Advanced Wound Dressing Material",
+        "category": "consumables",
+        "billedAmount": 2163,
+        "insurancePaid": 2163,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S1-ITEM-019",
+        "itemName": "Central Line and Catheter Kit",
+        "category": "consumables",
+        "billedAmount": 3992,
+        "insurancePaid": 3992,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S1-ITEM-020",
+        "itemName": "Orthopaedic Fixation Implant",
+        "category": "implants",
+        "billedAmount": 29228,
+        "insurancePaid": 18249.11,
+        "deductionReason": "room-rent-proportionate"
+      },
+      {
+        "id": "S1-ITEM-021",
+        "itemName": "Admission and Administrative Charges",
+        "category": "non_medical",
+        "billedAmount": 2778,
+        "insurancePaid": 2778,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S1-ITEM-022",
+        "itemName": "Attendant Convenience Charges",
+        "category": "non_medical",
+        "billedAmount": 1376,
+        "insurancePaid": 1376,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S1-ITEM-023",
+        "itemName": "Medical Records and Documentation",
+        "category": "non_medical",
+        "billedAmount": 923,
+        "insurancePaid": 923,
+        "deductionReason": "none"
+      }
+    ]
+  },
+  {
+    "id": "reclassified-items-deducted",
+    "name": "Reclassified items still deducted",
+    "description": "Items documented as reclassified-payable were still denied under the non-payable list.",
+    "policy": {
+      "roomRentCapPerDay": 5976,
+      "daysAdmitted": 7
+    },
+    "lineItems": [
+      {
+        "id": "S2-ITEM-001",
+        "itemName": "Private Room Charges",
+        "category": "room",
+        "billedAmount": 77133,
+        "insurancePaid": 41832,
+        "deductionReason": "room-rent-cap"
+      },
+      {
+        "id": "S2-ITEM-002",
+        "itemName": "Ward Nursing and Monitoring",
+        "category": "nursing",
+        "billedAmount": 27154,
+        "insurancePaid": 27154,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S2-ITEM-003",
+        "itemName": "Critical Care Step-Down Monitoring",
+        "category": "nursing",
+        "billedAmount": 19261,
+        "insurancePaid": 19261,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S2-ITEM-004",
+        "itemName": "Lead Surgeon Professional Fee",
+        "category": "surgeon_fee",
+        "billedAmount": 75036,
+        "insurancePaid": 101,
+        "deductionReason": "other"
+      },
+      {
+        "id": "S2-ITEM-005",
+        "itemName": "Assistant Surgeon Fee",
+        "category": "surgeon_fee",
+        "billedAmount": 15686,
+        "insurancePaid": 15686,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S2-ITEM-006",
+        "itemName": "Modular Operating Theatre Charges",
+        "category": "operating_theatre",
+        "billedAmount": 46433,
+        "insurancePaid": 9396,
+        "deductionReason": "other"
+      },
+      {
+        "id": "S2-ITEM-007",
+        "itemName": "Specialized OT Equipment Usage",
+        "category": "operating_theatre",
+        "billedAmount": 21607,
+        "insurancePaid": 21607,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S2-ITEM-008",
+        "itemName": "Anaesthetist and Monitoring Fee",
+        "category": "anaesthesia",
+        "billedAmount": 23683,
+        "insurancePaid": 23683,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S2-ITEM-009",
+        "itemName": "Contrast MRI Study",
+        "category": "investigations",
+        "billedAmount": 17769,
+        "insurancePaid": 17769,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S2-ITEM-010",
+        "itemName": "CT Angiography",
+        "category": "investigations",
+        "billedAmount": 11507,
+        "insurancePaid": 11507,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S2-ITEM-011",
+        "itemName": "Histopathology and Culture Panel",
+        "category": "investigations",
+        "billedAmount": 9073,
+        "insurancePaid": 9073,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S2-ITEM-012",
+        "itemName": "Serial Blood and Metabolic Panels",
+        "category": "investigations",
+        "billedAmount": 4755,
+        "insurancePaid": 4755,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S2-ITEM-013",
+        "itemName": "IV Antibiotic Course",
+        "category": "pharmacy",
+        "billedAmount": 10318,
+        "insurancePaid": 10318,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S2-ITEM-014",
+        "itemName": "Post-Operative Analgesics",
+        "category": "pharmacy",
+        "billedAmount": 6075,
+        "insurancePaid": 6075,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S2-ITEM-015",
+        "itemName": "Infusions and Supportive Medicines",
+        "category": "pharmacy",
+        "billedAmount": 6409,
+        "insurancePaid": 6409,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S2-ITEM-016",
+        "itemName": "Sterile Gloves and Procedure Masks",
+        "category": "consumables",
+        "billedAmount": 2667,
+        "insurancePaid": 0,
+        "deductionReason": "non-payable",
+        "nonPayableListStatus": "reclassified-payable"
+      },
+      {
+        "id": "S2-ITEM-017",
+        "itemName": "Syringes, Needles and IV Cannulas",
+        "category": "consumables",
+        "billedAmount": 3997,
+        "insurancePaid": 0,
+        "deductionReason": "non-payable",
+        "nonPayableListStatus": "reclassified-payable"
+      },
+      {
+        "id": "S2-ITEM-018",
+        "itemName": "Advanced Wound Dressing Material",
+        "category": "consumables",
+        "billedAmount": 2781,
+        "insurancePaid": 2781,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S2-ITEM-019",
+        "itemName": "Central Line and Catheter Kit",
+        "category": "consumables",
+        "billedAmount": 4038,
+        "insurancePaid": 4038,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S2-ITEM-020",
+        "itemName": "Orthopaedic Fixation Implant",
+        "category": "implants",
+        "billedAmount": 30857,
+        "insurancePaid": 30857,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S2-ITEM-021",
+        "itemName": "Admission and Administrative Charges",
+        "category": "non_medical",
+        "billedAmount": 2193,
+        "insurancePaid": 0,
+        "deductionReason": "non-payable",
+        "nonPayableListStatus": "reclassified-payable"
+      },
+      {
+        "id": "S2-ITEM-022",
+        "itemName": "Attendant Convenience Charges",
+        "category": "non_medical",
+        "billedAmount": 1444,
+        "insurancePaid": 1444,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S2-ITEM-023",
+        "itemName": "Medical Records and Documentation",
+        "category": "non_medical",
+        "billedAmount": 733,
+        "insurancePaid": 0,
+        "deductionReason": "non-payable",
+        "nonPayableListStatus": "reclassified-payable"
+      }
+    ]
+  },
+  {
+    "id": "room-ratio-arithmetic-error",
+    "name": "Room-ratio arithmetic error",
+    "description": "The deduction is applied to a room-linked charge, but the insurer used the wrong arithmetic.",
+    "policy": {
+      "roomRentCapPerDay": 5896,
+      "daysAdmitted": 7
+    },
+    "lineItems": [
+      {
+        "id": "S3-ITEM-001",
+        "itemName": "Private Room Charges",
+        "category": "room",
+        "billedAmount": 78058,
+        "insurancePaid": 41272,
+        "deductionReason": "room-rent-cap"
+      },
+      {
+        "id": "S3-ITEM-002",
+        "itemName": "Ward Nursing and Monitoring",
+        "category": "nursing",
+        "billedAmount": 28499,
+        "insurancePaid": 10301.42,
+        "deductionReason": "room-rent-proportionate"
+      },
+      {
+        "id": "S3-ITEM-003",
+        "itemName": "Critical Care Step-Down Monitoring",
+        "category": "nursing",
+        "billedAmount": 18329,
+        "insurancePaid": 18329,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S3-ITEM-004",
+        "itemName": "Lead Surgeon Professional Fee",
+        "category": "surgeon_fee",
+        "billedAmount": 72332,
+        "insurancePaid": 101,
+        "deductionReason": "other"
+      },
+      {
+        "id": "S3-ITEM-005",
+        "itemName": "Assistant Surgeon Fee",
+        "category": "surgeon_fee",
+        "billedAmount": 18791,
+        "insurancePaid": 18791,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S3-ITEM-006",
+        "itemName": "Modular Operating Theatre Charges",
+        "category": "operating_theatre",
+        "billedAmount": 46498,
+        "insurancePaid": 15125.580000000002,
+        "deductionReason": "other"
+      },
+      {
+        "id": "S3-ITEM-007",
+        "itemName": "Specialized OT Equipment Usage",
+        "category": "operating_theatre",
+        "billedAmount": 22431,
+        "insurancePaid": 22431,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S3-ITEM-008",
+        "itemName": "Anaesthetist and Monitoring Fee",
+        "category": "anaesthesia",
+        "billedAmount": 25319,
+        "insurancePaid": 25319,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S3-ITEM-009",
+        "itemName": "Contrast MRI Study",
+        "category": "investigations",
+        "billedAmount": 16443,
+        "insurancePaid": 16443,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S3-ITEM-010",
+        "itemName": "CT Angiography",
+        "category": "investigations",
+        "billedAmount": 13519,
+        "insurancePaid": 13519,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S3-ITEM-011",
+        "itemName": "Histopathology and Culture Panel",
+        "category": "investigations",
+        "billedAmount": 7026,
+        "insurancePaid": 7026,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S3-ITEM-012",
+        "itemName": "Serial Blood and Metabolic Panels",
+        "category": "investigations",
+        "billedAmount": 5767,
+        "insurancePaid": 5767,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S3-ITEM-013",
+        "itemName": "IV Antibiotic Course",
+        "category": "pharmacy",
+        "billedAmount": 10518,
+        "insurancePaid": 10518,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S3-ITEM-014",
+        "itemName": "Post-Operative Analgesics",
+        "category": "pharmacy",
+        "billedAmount": 6815,
+        "insurancePaid": 6815,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S3-ITEM-015",
+        "itemName": "Infusions and Supportive Medicines",
+        "category": "pharmacy",
+        "billedAmount": 6062,
+        "insurancePaid": 6062,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S3-ITEM-016",
+        "itemName": "Sterile Gloves and Procedure Masks",
+        "category": "consumables",
+        "billedAmount": 3245,
+        "insurancePaid": 3245,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S3-ITEM-017",
+        "itemName": "Syringes, Needles and IV Cannulas",
+        "category": "consumables",
+        "billedAmount": 3703,
+        "insurancePaid": 3703,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S3-ITEM-018",
+        "itemName": "Advanced Wound Dressing Material",
+        "category": "consumables",
+        "billedAmount": 2067,
+        "insurancePaid": 2067,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S3-ITEM-019",
+        "itemName": "Central Line and Catheter Kit",
+        "category": "consumables",
+        "billedAmount": 4451,
+        "insurancePaid": 4451,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S3-ITEM-020",
+        "itemName": "Orthopaedic Fixation Implant",
+        "category": "implants",
+        "billedAmount": 26689,
+        "insurancePaid": 26689,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S3-ITEM-021",
+        "itemName": "Admission and Administrative Charges",
+        "category": "non_medical",
+        "billedAmount": 1843,
+        "insurancePaid": 1843,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S3-ITEM-022",
+        "itemName": "Attendant Convenience Charges",
+        "category": "non_medical",
+        "billedAmount": 1504,
+        "insurancePaid": 1504,
+        "deductionReason": "none"
+      },
+      {
+        "id": "S3-ITEM-023",
+        "itemName": "Medical Records and Documentation",
+        "category": "non_medical",
+        "billedAmount": 654,
+        "insurancePaid": 654,
+        "deductionReason": "none"
+      }
+    ]
+  }
+]
